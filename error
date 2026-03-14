@@ -1,0 +1,104 @@
+npm WARN deprecated npmlog@4.1.2: This package is no longer supported.
+[+] build 1/2ecated gauge@2.7.4: This package is no longer supported.
+[+] build 1/2ml-automotive-edgeimpulse Building                                     128.3s
+ ⠋ Image tinyml-automotive-edgeimpulse Building                                     129.0s
+ ✔ Image tinyml-automotive-tflm        Built                                        8.0s
+npm WARN deprecated glob@10.5.0: Old versions of glob are not supported, and contain widel[+] build 1/2security vulnerabilities, which have been fixed in the current version. Pleas ⠸ Image tinyml-automotive-edgeimpulse Building                                     130.3s
+[+] build 1/2ml-automotive-tflm        Built                                        8.0s
+ ⠴ Image tinyml-automotive-edgeimpulse Building                                     130.5s
+ ✔ Image tinyml-automotive-tflm        Built                                        8.0s
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated uuid@3.4.0: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+npm WARN deprecated tar@7.4.3: Old versions of tar are not supported, and contain widely p[+] build 1/2urity vulnerabilities, which have been fixed in the current version. Please u[+] build 1/2ml-automotive-edgeimpulse Building                                     130.8s
+ ⠦ Image tinyml-automotive-edgeimpulse Building                                     131.6s
+ ✔ Image tinyml-automotive-tflm        Built                                        8.0sed
+npm WARN cleanup Failed to remove some directories [
+npm WARN cleanup   [
+npm WARN cleanup     '/usr/local/lib/node_modules',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp/vendor/8.14.5'] {
+npm WARN cleanup       errno: -39,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp/vendor/8.14.5'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     '/usr/local/lib/node_modules/edge-impulse-cli',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp'] {
+npm WARN cleanup       errno: -39,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     '/usr/local/lib/node_modules/edge-impulse-cli/node_modules',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp'] {
+npm WARN cleanup       errno: -39,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp'] {
+npm WARN cleanup       errno: -39,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/sharp'
+npm WARN cleanup     }
+npm WARN cleanup   ]
+npm WARN cleanup ]
+npm ERR! code 1
+npm ERR! path /usr/local/lib/node_modules/edge-impulse-cli/node_modules/@serialport/bindings
+npm ERR! command failed
+npm ERR! command sh -c prebuild-install --tag-prefix @serialport/bindings@ || node-gyp rebuild
+npm ERR! gyp info it worked if it ends with ok
+npm ERR! gyp info using node-gyp@11.1.0
+npm ERR! gyp info using node@20.19.2 | linux | x64
+npm ERR! gyp info find Python using Python version 3.10.20 found at "/usr/local/bin/python3"
+npm ERR! gyp info spawn /usr/local/bin/python3
+npm ERR! gyp info spawn args [
+npm ERR! gyp info spawn args '/usr/share/nodejs/node-gyp/gyp/gyp_main.py',
+npm ERR! gyp info spawn args 'binding.gyp',
+npm ERR! gyp info spawn args '-f',
+npm ERR! gyp info spawn args 'make',
+npm ERR! gyp info spawn args '-I',
+npm ERR! gyp info spawn args '/usr/local/lib/node_modules/edge-impulse-cli/node_modules/@serialport/bindings/build/config.gypi',
+npm ERR! gyp info spawn args '-I',
+npm ERR! gyp info spawn args '/usr/share/nodejs/node-gyp/addon.gypi',
+npm ERR! gyp info spawn args '-I',
+npm ERR! gyp info spawn args '/usr/include/nodejs/common.gypi',
+npm ERR! gyp info spawn args '-Dlibrary=shared_library',
+npm ERR! gyp info spawn args '-Dvisibility=default',
+npm ERR! gyp info spawn args '-Dnode_root_dir=/usr/include/nodejs',
+npm ERR! gyp info spawn args '-Dnode_gyp_dir=/usr/share/nodejs/node-gyp',
+npm ERR! gyp info spawn args '-Dnode_lib_file=/usr/include/nodejs/<(target_arch)/node.lib',
+npm ERR! gyp info spawn args '-Dmodule_root_dir=/usr/local/lib/node_modules/edge-impulse-cli/node_modules/@serialport/bindings',
+npm ERR! gyp info spawn args '-Dnode_engine=v8',
+npm ERR! gyp info spawn args '--depth=.',
+npm ERR! gyp info spawn args '--no-parallel',
+npm ERR! gyp info spawn args '--generator-output',
+npm ERR! gyp info spawn args 'build',
+npm ERR! gyp info spawn args '-Goutput_dir=.'
+npm ERR! gyp info spawn args ]
+npm ERR! Traceback (most recent call last):
+npm ERR!   File "/usr/share/nodejs/node-gyp/gyp/gyp_main.py", line 5, in <module>
+npm ERR!     from gyp import script_main
+npm ERR! ModuleNotFoundError: No module named 'gyp'
+npm ERR! gyp ERR! configure error 
+npm ERR! gyp ERR! stack Error: `gyp` failed with exit code: 1
+npm ERR! gyp ERR! stack at ChildProcess.<anonymous> (/usr/share/nodejs/node-gyp/lib/configure.js:321:18)
+npm ERR! gyp ERR! stack at ChildProcess.emit (node:events:524:28)
+npm ERR! gyp ERR! stack at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+npm ERR! gyp ERR! System Linux 6.19.6-arch1-1
+npm ERR! gyp ERR! command "/usr/bin/node" "/usr/share/nodejs/node-gyp/bin/node-gyp.js" "rebuild"
+npm ERR! gyp ERR! cwd /usr/local/lib/node_modules/edge-impulse-cli/node_modules/@serialport/bindings
+npm ERR! gyp ERR! node -v v20.19.2
+npm ERR! gyp ERR! node-gyp -v v11.1.0
+npm ERR! gyp ERR! not ok
+[+] build 1/2
+ ⠇ Image tinyml-automotive-edgeimpulse Building                                     131.8s
+ ✔ Image tinyml-automotive-tflm        Built                                        8.0s
+The command '/bin/sh -c npm install -g edge-impulse-cli' returned a non-zero code: 1

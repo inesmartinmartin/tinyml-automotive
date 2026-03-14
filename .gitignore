@@ -1,3 +1,21 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Data & outputs (large files)
 data/
-models/*.tflite
-__pycache__
+models/
+benchmarks/*.csv     # or benchmarks/ if you don't want any of it
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.log
+
+# OS
+.DS_Store            # Mac
+Thumbs.db            # Windows
