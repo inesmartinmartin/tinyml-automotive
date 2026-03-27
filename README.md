@@ -1,6 +1,6 @@
-# TinyML for Brake Fault Detection
+# TinyML for STG25-26
 
-Comparison of TensorFlow Lite Micro and Edge Impulse for brake fault detection, using Docker for reproducibility.
+Comparison of TensorFlow Lite Micro and Edge Impulse for \[\], using Docker for reproducibility.
 
 ## Structure
 - `docker/tflm/` — TF Lite Micro environment

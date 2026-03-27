@@ -1,21 +1,24 @@
-# Python
+# python
 __pycache__/
 **/__pycache__/
 *.pyc
 *.pyo
 .env
 
-# Data & outputs (large files)
-data/
+
+data/processed/
 models/
-benchmarks/*.csv     # or benchmarks/ if you don't want any of it
-
-# Jupyter
+benchmarks/
 .ipynb_checkpoints/
-
-# Docker
-*.log
+*.log 
 
 # OS
-.DS_Store            # Mac
-Thumbs.db            # Windows
+.DS_Store
+Thumbs.db
+
+# keep folder structure
+!data/processed/.gitkeep
+!models/.gitkeep
+!benchmarks/.gitkeep
+
+.vscode/

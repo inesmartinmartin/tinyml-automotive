@@ -1,5 +1,9 @@
 __pycache__/
 *.pyc
 .git/
-data/        # large datasets — mount as a volume instead
-models/      # output files — mount as a volume instead
+.gitignore
+data/
+models/
+notebooks/
+*.log
+.env
