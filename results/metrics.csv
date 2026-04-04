@@ -1,1 +1,3 @@
 tool,stage,metric,value,unit,notes
+TFLM,conversion,accuracy,1.0000,ratio,float tflite on X_test
+TFLM,conversion,model_size,143,KB,float tflite file size
