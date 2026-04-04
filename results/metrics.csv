@@ -1,3 +1,7 @@
 tool,stage,metric,value,unit,notes
+TFLM,training,accuracy,1.0000,ratio,keras val accuracy
+TFLM,training,params,35108,count,from model.summary()
 TFLM,conversion,accuracy,1.0000,ratio,float tflite on X_test
 TFLM,conversion,model_size,143,KB,float tflite file size
+TFLM,conversion,accuracy,1.0000,ratio, int8 tflite on X_test
+TFLM,conversion,model_size,37.4,KB, int8 tflite file size
