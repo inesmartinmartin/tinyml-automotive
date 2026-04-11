@@ -8,12 +8,21 @@ def evaluate_tflite(model_bytes, X_test, y_test):
     input_details  = interpreter.get_input_details()[0]
     output_details = interpreter.get_output_details()[0]
 
+    scale     = input_details['quantization'][0]
+    zero_point = input_details['quantization'][1]
+
     correct = 0
     for i in range(len(X_test)):
         sample = X_test[i:i+1].astype(np.float32)
+
+        # quantize if model expects int8
+        if input_details['dtype'] == np.int8:
+            sample = (sample / scale + zero_point).astype(np.int8)
+
         interpreter.set_tensor(input_details['index'], sample)
         interpreter.invoke()
         output = interpreter.get_tensor(output_details['index'])
+
         if np.argmax(output) == y_test[i]:
             correct += 1
 
@@ -50,6 +59,9 @@ if __name__ == '__main__':
     converter2 = tf.lite.TFLiteConverter.from_keras_model(model)
     converter2.optimizations = [tf.lite.Optimize.DEFAULT]
     converter2.representative_dataset = representative_dataset(X_train)
+    converter2.target_spec.supported_ops = [tf.lite.OpsSet.TFLITE_BUILTINS_INT8]
+    converter2.inference_input_type = tf.int8
+    converter2.inference_output_type = tf.int8
     tflite_int8 = converter2.convert()
     with open('models/model_int8.tflite', 'wb') as f:
         f.write(tflite_int8)

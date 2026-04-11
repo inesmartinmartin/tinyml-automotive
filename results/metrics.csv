@@ -5,3 +5,12 @@ TFLM,conversion,accuracy,1.0000,ratio,float tflite on X_test
 TFLM,conversion,model_size,143,KB,float tflite file size
 TFLM,conversion,accuracy,1.0000,ratio, int8 tflite on X_test
 TFLM,conversion,model_size,37.4,KB, int8 tflite file size
+TFLM,deployment,latency,2620,us,avg over 100 runs Invoke() only
+TFLM,deployment,flash,379144,bytes,from Arduino IDE after upload
+TFLM,deployment,ram,99928,bytes,global variables from Arduino IDE
+TFLM,deployment,accuracy,1.0000,ratio,on-device INT8 X_test all 178 samples
+EdgeImpulse,training,accuracy,1.0000,ratio,Edge Impulse dashboard Model Testing tab
+EdgeImpulse,deployment,latency_dsp,8,ms,from Serial output
+EdgeImpulse,deployment,latency_inference,2,ms,from Serial output
+EdgeImpulse,deployment,flash,207176,bytes,from Arduino IDE after upload
+EdgeImpulse,deployment,ram,49296,bytes,global variables from Arduino IDE
